@@ -6,7 +6,7 @@ A two-wheeled self-balancing robot developed using an STM32 microcontroller, cus
 
 The robot operates as an inverted pendulum. It continuously measures its orientation and adjusts motor speed and direction to correct its balance.
 
-**Key Features**
+### Key Features
 - Real-time orientation estimation using an MPU-6050 IMU.
 - Kalman filtering for accelerometer and gyroscope sensor fusion.
 - PID-based balance control.
@@ -48,7 +48,7 @@ Firmware was developed in embedded C using STM32CubeIDE.
 
 ## PCB Design
 
-Designed a custom PCB in Altium Designer to integrate the robot's electronics.
+Designed a custom PCB in KiCad to integrate the robot's electronics.
 
 - Integrated STM32, IMU, motor driver, and voltage regulation circuitry.
 - Optimized IC placement and decoupling capacitor positioning.
@@ -88,9 +88,16 @@ The PCB underwent multiple design iterations to refine component placement, rout
 ```text
 Self-Balancing-Robot/
 │
-├── selfBalancingRobot/       # STM32 firmware
+├── selfBalancingRobot/
+│   └── Core/
+│       └── Src/
+│           ├── MPU6050.c              # IMU communication and sensor data
+│           ├── PID.c                  # PID control algorithm
+│           ├── main.c                 # Main application
+│           ├── motor.c                # Motor control
 │
-├── SelfBalancingRobot(PCB)/  # PCB design files
+├── SelfBalancingRobot(PCB)/
+│                                      # KiCad PCB design files
 │
 └── README.md
 ```
@@ -100,12 +107,10 @@ Self-Balancing-Robot/
 - **Programming:** C
 - **Microcontroller:** STM32F411CEU6
 - **IDE:** STM32CubeIDE
-- **PCB Design:** Altium Designer
+- **PCB Design:** KiCad
 - **Communication:** I²C, UART
 - **Control Systems:** PID, Kalman Filter
 - **Hardware:** ST-LINK, Oscilloscope, Multimeter
-
-
 
 
 
