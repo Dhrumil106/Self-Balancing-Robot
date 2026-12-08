@@ -105,12 +105,6 @@ Self-Balancing-Robot/
 - **Control Systems:** PID, Kalman Filter
 - **Hardware:** ST-LINK, Oscilloscope, Multimeter
 
-## Future Improvements
-
-- Improve balance recovery and disturbance rejection.
-- Implement more advanced control algorithms.
-- Improve wireless monitoring and parameter tuning.
-
 
 
 
